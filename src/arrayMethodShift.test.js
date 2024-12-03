@@ -16,6 +16,7 @@ test(`shift2 doesn't call default shift`, () => {
 
 test('Shift single item', () => {
   const source = [0, 1, 2, 3];
+
   const result = source.shift2();
 
   expect(source)
@@ -27,6 +28,7 @@ test('Shift single item', () => {
 
 test('Shift from empty array', () => {
   const source = [];
+
   const result = source.shift2();
 
   expect(source)
@@ -38,6 +40,7 @@ test('Shift from empty array', () => {
 
 test('Shift ignores arguments', () => {
   const source = [0, 1, 2, 3];
+
   const result = source.shift2(2);
 
   expect(source)
